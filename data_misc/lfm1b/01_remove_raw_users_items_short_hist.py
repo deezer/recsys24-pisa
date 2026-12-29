@@ -54,7 +54,7 @@ if not os.path.exists(valid_users_path):
                         total_users[user_id]['max_ts'] = timestamp
         pickle.dump(total_users, open(total_users_path, 'wb'))
     else:
-        logger.info(f'Load user history timstamps from {total_users_path}...')
+        logger.info(f'Load user history timestamps from {total_users_path}...')
         total_users = pickle.load(open(total_users_path, 'rb'))
     logger.info(f'Total number of users: {len(total_users)}')
     logger.info(f'Filter out users with history less than '

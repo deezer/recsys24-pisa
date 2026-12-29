@@ -29,7 +29,7 @@ def build_sparse_adjacency_matrix(user_sessions, level, recent_hist,
         if n_last_sess > 0:
             for uid, sessions in tqdm(user_sessions.items(),
                                       desc=f'Calculate session-level {n_last_sess} '
-                                           f'last sess co-occurence frequencies...'):
+                                           f'last sess co-occurrence frequencies...'):
                 for idx in range(start_idx, len(sessions) + split_idx):
                     sess = sessions[idx]
                     if n_last_sess > 1:
@@ -48,7 +48,7 @@ def build_sparse_adjacency_matrix(user_sessions, level, recent_hist,
                         add_tuple(t, pairs)
         else:
             for uid, sessions in tqdm(user_sessions.items(),
-                                      desc='Calculate session-level co-occurence frequencies...'):
+                                      desc='Calculate session-level co-occurrence frequencies...'):
                 for sess in sessions[start_idx:split_idx]:
                     if track_art_map is None:
                         id_list = [item_dict[tid] for tid in sess['track_ids']]
@@ -68,7 +68,7 @@ def build_sparse_adjacency_matrix(user_sessions, level, recent_hist,
                     else:
                         user_hist[uid].add(item_dict[track_art_map[tid]])
         for uid, hist in tqdm(user_hist.items(),
-                              desc='Calculate user-level co-occurence frequencies...'):
+                              desc='Calculate user-level co-occurrence frequencies...'):
             id_list = list(hist)
             for t in list(itertools.product(id_list, id_list)):
                 add_tuple(t, pairs)
