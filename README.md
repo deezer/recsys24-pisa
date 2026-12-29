@@ -46,7 +46,7 @@ For LFM1B, if the pretrained embeddings are used ("pretrained" in configuration
 file
 is set to "item", otherwise "nopretrained"), we first need to generate
 pretrained embeddings as
-following:
+follows:
 
 1. Download data and put it into `exp/data` directory. For example
    `exp/data/lfm1b`
@@ -55,12 +55,12 @@ following:
 3. The output pretrained embeddings will be found in `exp/data/lfm1b`
 
 For Deezer dataset, the pretrained embeddings are calculated beforehand by our
-internal model and are provided alongside with user sessions.
+internal model and are provided along with user sessions.
 
 ### Main scripts
 
 To run the experiments, from the root directory in the terminal (recsys24-pisa),
-run the command `./script/run_pisa.sh`
+run the command `./scripts/run_pisa.sh`
 
 ### Some results
 
@@ -72,7 +72,7 @@ run the command `./script/run_pisa.sh`
 
 ##### DEEZER
 
-<img src="images/lfm_repeat_vs_non-repeat.svg" width="800" />
+<img src="images/deezer_repeat_vs_non-repeat.svg" width="800" />
 
 #### PISA vs. Other repeat-aware baselines
 

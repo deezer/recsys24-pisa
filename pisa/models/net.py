@@ -23,7 +23,7 @@ class PISA(Model):
         self.pm_activate = model_params['actr']['pm'].get('activate', True)
         self.pm_embtype = model_params['actr']['pm'].get('emb', 'learn')
         self.flatten_actr = model_params['actr'].get('flatten_actr', 1)
-        # alwasy true for BLL
+        # always true for BLL
         self.num_active_comp = sum([True, self.spread_activate, self.pm_activate])
         self.n_last_sess = model_params['actr']['spread'].get('n_last_sess', 0)
 

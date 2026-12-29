@@ -13,12 +13,12 @@ from data_misc.lfm1b.utils import mat_to_dict
 
 class Trainer:
     """
-    Trainer is responsible to estimate paramaters
+    Trainer is responsible to estimate parameters
     for a given model
     """
     def __init__(self, sess, model, params):
         """
-        Initialization a trainer. The trainer will be responsible
+        Initialization of a trainer. The trainer will be responsible
         to train the model
         :param sess: global session
         :param model: model to be trained

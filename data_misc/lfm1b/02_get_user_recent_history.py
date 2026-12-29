@@ -60,7 +60,7 @@ if not os.path.exists(valid_users_recent_history_path):
                     # explicit remove data due to memory leak, don't know why
                     del data
                     gc.collect()
-                    # refrech data
+                    # refresh data
                     data = []
                 if user_id not in processed_users:
                     n_users += 1

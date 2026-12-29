@@ -96,7 +96,7 @@ def feedforward(inputs,
                 reuse=None,
                 normalized=False):
     """
-    Feed forwork network component
+    Feed forward network component
     :param inputs: A 3d tensor with shape of [N, T, C]
     :param num_units: A list of two integers
     :param scope: Optional scope for `variable_scope`
